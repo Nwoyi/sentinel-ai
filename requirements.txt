@@ -1,0 +1,7 @@
+tree-sitter-language-pack
+fastapi
+uvicorn[standard]
+pydantic
+python-dotenv
+openai
+httpx
